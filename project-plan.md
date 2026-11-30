@@ -1,0 +1,72 @@
+# Final Project Plan
+
+## Milestone 1: Plan
+
+Path: B
+
+### Enhancement: Markdown Support
+
+What the user will see: Users will be able to format their blog posts using Markdown, including headings, bold text, lists, and links. They will also be able to preview their formatting before publishing.
+
+Back-end changes: None.
+
+Front-end changes: Update PostDetail.jsx to display Markdown, PostCard.jsx to show readable previews, and PostForm.jsx to include a Markdown preview. Update the CSS for Markdown formatting.
+
+New packages: react-markdown, remark-gfm, remove-markdown.
+
+What I will test:
+
+- Headings, bold text, and italic text display correctly.
+- Ordered and unordered lists display correctly.
+- The preview matches the published post.
+- HTML entered into a post does not execute.
+- Post cards display readable previews.
+- Code blocks and links display correctly.
+
+### Enhancement: Search
+
+What the user will see: Users will be able to search for posts by title or body using a search box on the home page. Results will update after the user stops typing, and a clear button will reset the search.
+
+Back-end changes: Update GET /api/posts in server.js to accept a search query parameter and search the title and body using case-insensitive regular expressions. Escape special characters in the search text.
+
+Front-end changes: Update Home.jsx to include a search box, clear button, debounced input, and a message when no results are found. Update getPosts in api.js to send the search parameter.
+
+New packages: None.
+
+What I will test:
+
+- Search finds posts by title.
+- Search finds posts by body.
+- Search works regardless of capitalization.
+- Special characters do not cause errors.
+- The clear button displays all posts again.
+- A message appears when no posts match.
+- Results update after the user stops typing.
+
+### Task List
+
+1. Write and submit the project plan - Week 1
+2. Install Markdown packages - Week 2
+3. Add Markdown formatting to the post detail page - Week 2
+4. Add Markdown preview and update post cards - Week 2
+5. Implement the back-end search functionality - Week 3
+6. Add the search box and clear button to the home page - Week 3
+7. Update and submit Milestone 2 - Week 3
+8. Test both enhancements and existing features - Week 4
+9. Update the README and final test results - Week 4
+10. Record the demonstration video and submit the final project - Week 4
+
+### Questions or Risks
+
+I am unsure how Markdown previews and debounced searching will work with the existing application. I will review the recommended resources and test each change before moving on.
+
+## AI Usage
+
+Tools: ChatGPT
+
+What I used them for:
+
+- Helped organize the project plan.
+
+
+How I checked the result: I will compare the plan with the instructor's requirements and test each enhancement as I implement it.
