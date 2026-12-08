@@ -67,6 +67,44 @@ Tools: ChatGPT
 What I used them for:
 
 - Helped organize the project plan.
+- Helped plan the Markdown and Search enhancements.
+- Guided me through installing the Markdown packages.
 
+How I checked the result: I created a test post with headings, bold text, italic text,
+lists, and a link. I verified that the formatting displayed
+correctly as both a logged-in user and a visitor.
 
-How I checked the result: I will compare the plan with the instructor's requirements and test each enhancement as I implement it.
+## Milestone 2: Progress
+
+Task status:
+
+1. Write and submit the project plan - Done
+2. Install Markdown packages - Done
+3. Add Markdown formatting to the post detail page - Done
+4. Add Markdown preview and update post cards - Not started
+5. Implement the back-end search functionality - Not started
+6. Add the search box and clear button to the home page - Not started
+7. Update and submit Milestone 2 - In progress
+8. Test both enhancements and existing features - Not started
+9. Update the README and final test results - Not started
+10. Record the demonstration video and submit the final project - Not started
+
+What works now:
+- Markdown packages installed successfully.
+  Commit: "Install Markdown packages"
+- Markdown formatting displays correctly on the post detail page.
+  Commit: "Add Markdown formatting to post detail page"
+
+Changes to the plan:
+The Markdown preview, post card updates, and search functionality
+will be completed during the final project week.
+
+Problems:
+I was unsure how to integrate Markdown into the existing post
+detail page. I solved this by using react-markdown and remark-gfm
+and adding CSS for the formatted content.
+
+Remaining work:
+Complete the Markdown preview and post card updates, implement
+the search functionality, test both enhancements and existing
+features, update the README, and record the demonstration video.
