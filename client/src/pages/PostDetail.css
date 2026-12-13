@@ -94,3 +94,30 @@
   color: #21a1c4;
   text-decoration: underline;
 }
+.post-detail-body h1,
+.post-detail-body h2,
+.post-detail-body h3 {
+  margin: 20px 0 10px;
+}
+
+.post-detail-body ul,
+.post-detail-body ol {
+  padding-left: 30px;
+  margin-bottom: 15px;
+}
+
+.post-detail-body pre {
+  background-color: #f4f4f4;
+  padding: 15px;
+  border-radius: 5px;
+  overflow-x: auto;
+}
+
+.post-detail-body code {
+  font-family: monospace;
+}
+
+.post-detail-body a {
+  color: #007bff;
+  text-decoration: underline;
+}
