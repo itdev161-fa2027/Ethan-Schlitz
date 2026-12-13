@@ -60,19 +60,6 @@ What I will test:
 
 I am unsure how Markdown previews and debounced searching will work with the existing application. I will review the recommended resources and test each change before moving on.
 
-## AI Usage
-
-Tools: ChatGPT
-
-What I used them for:
-
-- Helped organize the project plan.
-- Helped plan the Markdown and Search enhancements.
-- Guided me through installing the Markdown packages.
-
-How I checked the result: I created a test post with headings, bold text, italic text,
-lists, and a link. I verified that the formatting displayed
-correctly as both a logged-in user and a visitor.
 
 ## Milestone 2: Progress
 
@@ -108,3 +95,66 @@ Remaining work:
 Complete the Markdown preview and post card updates, implement
 the search functionality, test both enhancements and existing
 features, update the README, and record the demonstration video.
+## Milestone 3: Final Results
+
+### Completed Enhancements
+
+Markdown Support:
+- Installed Markdown packages.
+- Added Markdown formatting to the post detail page.
+- Added live Markdown preview when creating and editing posts.
+- Removed Markdown symbols from post card previews.
+
+Search:
+- Implemented back-end search by title and body.
+- Added a search box and Clear button.
+- Added a 300ms debounce delay.
+- Added a message when no posts match.
+
+### Commits
+
+- Install Markdown packages
+- Add Markdown formatting to post detail page
+- Add Markdown preview and update post cards
+- Implement back-end search functionality
+- Add search box and clear button to home page
+
+### Test Results
+
+- Headings, bold text, and italic text: Passed
+- Ordered and unordered lists: Passed
+- Links and code blocks display correctly: Passed
+- Markdown preview matches published post: Passed
+- HTML script does not execute: Passed
+- Post card previews display plain text: Passed
+- Search by title and body: Passed
+- Case-insensitive search: Passed
+- Special characters: Passed
+- Clear button: Passed
+- No matching results message: Passed
+- Create, edit, and delete posts: Passed
+- Post ownership button visibility: Passed
+- Logged-out Markdown viewing: Passed
+- Production build: Passed with a bundle size warning
+
+### Known Issues
+
+The production build displays a bundle size warning,
+but the application builds and runs successfully.
+
+## AI Usage
+
+Tools: ChatGPT
+
+What I used them for:
+- Organizing the project plan.
+- Implementing Markdown formatting and live previews.
+- Updating post card previews.
+- Troubleshooting errors and styling the application.
+
+How I checked the result:
+I manually tested Markdown formatting, live previews,
+search functionality, and existing blog features in
+the browser. I also tested the API directly and ran
+a successful production build. I reviewed the results
+and corrected issues before committing the changes.
